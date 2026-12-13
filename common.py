@@ -24,7 +24,7 @@ def load_data():
 
     # Download dataset from Google Drive if not available
     if not DATA_PATH.exists():
-
+        DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
         file_id = "1caGEmC1-vjZSGK7iUvJKmANA1Oydh7KI"
 
         downloaded_file = gdown.download(
